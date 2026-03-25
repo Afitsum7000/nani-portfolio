@@ -27,7 +27,7 @@ export default function ContactPage() {
     <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
       <SectionHeading
         eyebrow="Contact"
-        title="Let’s architect the next chapter of digital finance together"
+        title="Let us architect the next chapter of digital finance together"
         description="Whether you are hiring for product, enablement, marketing ops, or API ecosystems—reach out with your goals, timelines, and success metrics."
       />
 
@@ -88,7 +88,7 @@ export default function ContactPage() {
             <p className="text-sm font-semibold text-foreground">Project inquiry</p>
             <p className="mt-2 text-sm text-muted">
               Include stack context (APIs, payments, Core banking integrations) and the business KPIs
-              you are optimizing—I'll respond with concrete next steps.
+              you are optimizing—I will respond with concrete next steps.
             </p>
             <div className="mt-8">
               <ContactForm />

@@ -19,6 +19,20 @@ const display = Fraunces({
 
 const baseUrl = getSiteUrl();
 
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: siteContent.person.fullName,
+  jobTitle: siteContent.person.headline,
+  description: siteContent.site.description,
+  url: baseUrl,
+  knowsAbout: siteContent.site.keywords,
+  nationality: {
+    "@type": "Country",
+    name: "Ethiopia",
+  },
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: {
@@ -63,6 +77,12 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <body className="min-h-full antialiased">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(structuredData),
+          }}
+        />
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
           <a href="#main-content" className="skip-link">
             Skip to content

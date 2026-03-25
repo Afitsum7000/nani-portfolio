@@ -381,6 +381,6 @@
   "resume": {
     "filePath": "/documents/helen-tigistu-resume.pdf",
     "fileName": "Helen_Tigistu_Resume.pdf",
-    "note": "Place your PDF at public/documents/helen-tigistu-resume.pdf. The viewer and download button use this path."
+    "note": "Add your PDF at public/documents/helen-tigistu-resume.pdf (see public/documents/ADD_RESUME_HERE.txt). Until the file exists, the inline preview falls back to manual download instructions."
   }
 }

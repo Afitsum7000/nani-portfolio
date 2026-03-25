@@ -1,36 +1,73 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Helen Tigistu — Fintech Portfolio
 
-## Getting Started
+Production-ready marketing and hiring site built with **Next.js (App Router)**, **React 19**, **TypeScript**, **Tailwind CSS v4**, **Framer Motion**, and **next-themes** for accessible light/dark experiences. Content is centralized in `src/content/portfolio.json` for quick edits without touching layout code.
 
-First, run the development server:
+## Features
+
+- Fintech-focused narrative with metric-driven achievements, timelines, and project case studies
+- Responsive shell with skip-link navigation, sticky header, and polished typography (Plus Jakarta Sans + Fraunces)
+- SEO metadata, Open Graph image route (`src/app/opengraph-image.tsx`), `sitemap.xml`, `robots.txt`, and JSON-LD `Person` schema
+- Contact form that composes a `mailto:` draft (no backend required) plus direct email, phone, and WhatsApp deep links
+- Resume page with PDF embed + download controls (add your file—see below)
+
+## Getting started
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Visit [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build
+npm start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Editing content
 
-## Learn More
+Update **`src/content/portfolio.json`** for:
 
-To learn more about Next.js, take a look at the following resources:
+- Profile, SEO keywords, and base URL (`site.baseUrl` should match your Vercel domain)
+- Navigation labels and routes
+- Experience, projects, skills, education, languages, and contact channels
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Replace placeholder contact values (`contact.email`, `contact.phone`, `contact.whatsappE164`) with production details. The WhatsApp link uses the international format without `+` (for example, `2519xxxxxxxx`).
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Resume PDF
 
-## Deploy on Vercel
+1. Export your final resume as a PDF.
+2. Save it to `public/documents/helen-tigistu-resume.pdf` (or update `resume.filePath` / `resume.fileName` inside `portfolio.json`).
+3. Re-deploy so `/resume` and all download buttons serve the new asset.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+See `public/documents/ADD_RESUME_HERE.txt` for a short reminder.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Visual assets
+
+- `public/images/hero-grid.svg` — hero decoration (swap with branded art if desired)
+- `public/images/avatar-placeholder.svg` — optional headshot placeholder
+
+## Deploying to Vercel
+
+1. Push the project to GitHub, GitLab, or Bitbucket (or import manually from the Vercel dashboard).
+2. In [vercel.com/new](https://vercel.com/new), import the repository.
+3. Vercel auto-detects Next.js. Keep the default build command (`next build`) and output settings.
+4. Add a production environment variable only if you later integrate a form API—`mailto` works out of the box.
+5. After the first deploy, set `site.baseUrl` inside `portfolio.json` to your live URL (for example, `https://your-domain.vercel.app`) so canonical links, Open Graph URLs, and structured data stay accurate. Redeploy after editing.
+
+Optional: connect a custom domain inside **Project → Settings → Domains**.
+
+## Stack reference
+
+| Layer        | Choice                          |
+| ------------ | ------------------------------- |
+| Framework    | Next.js 16 App Router           |
+| Styling      | Tailwind CSS v4                 |
+| Motion       | Framer Motion                   |
+| Theming      | next-themes                     |
+| Content      | `src/content/portfolio.json`    |
+| Hosting target | Vercel                        |
+
+## License
+
+Private portfolio—reuse only with permission from Helen Tigistu.

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { FadeIn } from "@/components/motion/fade-in";
 import { Panel } from "@/components/ui/panel";
 import { SectionHeading } from "@/components/ui/section-heading";
@@ -23,11 +24,30 @@ export default function AboutPage() {
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
-      <SectionHeading
-        eyebrow="About me"
-        title="A fintech operator at the intersection of product, growth, and service"
-        description="I help institutions ship trustworthy digital payment experiences—balancing technical depth with the clarity bankers, merchants, and customers need to adopt new capabilities."
-      />
+      <div className="flex flex-col gap-8 lg:flex-row lg:items-start">
+        <div className="shrink-0 lg:w-40">
+          <div className="overflow-hidden rounded-2xl border border-border/80 bg-surface/80 glow-ring">
+            <Image
+              src="/images/avatar-placeholder.svg"
+              alt={`${person.fullName} portrait placeholder—replace with a professional headshot`}
+              width={320}
+              height={320}
+              className="h-auto w-full"
+              priority
+            />
+          </div>
+          <p className="mt-3 text-xs text-muted">
+            Replace the file in public/images/avatar-placeholder.svg with your headshot, or point this
+            page to a new asset.
+          </p>
+        </div>
+        <SectionHeading
+          eyebrow="About me"
+          title="A fintech operator at the intersection of product, growth, and service"
+          description="I help institutions ship trustworthy digital payment experiences—balancing technical depth with the clarity bankers, merchants, and customers need to adopt new capabilities."
+          className="flex-1"
+        />
+      </div>
 
       <div className="mt-12 grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
         <FadeIn>

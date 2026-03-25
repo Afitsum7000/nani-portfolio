@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { FadeIn, Stagger, StaggerItem } from "@/components/motion/fade-in";
 import { Panel } from "@/components/ui/panel";
@@ -12,7 +13,8 @@ export default function HomePage() {
     <div>
       <section className="relative overflow-hidden border-b border-border/60">
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(94,234,212,0.18),_transparent_55%)] dark:bg-[radial-gradient(circle_at_top,_rgba(45,212,191,0.12),_transparent_55%)]" />
-        <div className="relative mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
+        <div className="relative mx-auto grid max-w-6xl gap-12 px-4 py-20 sm:px-6 sm:py-28 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:px-8">
+          <div>
           <FadeIn>
             <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-accent">
               Fintech product specialist · Digital banking · API integration
@@ -55,8 +57,22 @@ export default function HomePage() {
               </Link>
             </StaggerItem>
           </Stagger>
+          </div>
 
-          <div className="mt-14 grid gap-4 md:grid-cols-3">
+          <FadeIn className="hidden lg:block" delay={0.08}>
+            <div className="relative glow-ring rounded-2xl border border-border/70 bg-surface/40 p-4">
+              <Image
+                src="/images/hero-grid.svg"
+                alt=""
+                width={560}
+                height={420}
+                className="h-auto w-full rounded-xl"
+                priority
+              />
+            </div>
+          </FadeIn>
+
+          <div className="col-span-full mt-6 grid gap-4 md:grid-cols-3 lg:mt-2">
             {highlights.map((item, idx) => (
               <FadeIn key={item.label} delay={idx * 0.05}>
                 <Panel glow className="h-full">
