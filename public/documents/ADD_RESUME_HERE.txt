@@ -1,0 +1,6 @@
+Place your final resume PDF at:
+
+  public/documents/helen-tigistu-resume.pdf
+
+The site reads this path from src/content/portfolio.json (resume.filePath).
+After adding the file, redeploy to Vercel so the viewer and download button stay in sync.

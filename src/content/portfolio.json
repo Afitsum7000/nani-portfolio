@@ -1,0 +1,386 @@
+{
+  "site": {
+    "title": "Helen Tigistu | Fintech Product Specialist & Digital Banking",
+    "description": "Fintech product specialist with deep expertise in digital payments, API integration, bank enablement, marketing strategy, and customer experience. Based in Ethiopia, partnering with institutions including Dashen Bank and Oromia Bank.",
+    "keywords": [
+      "fintech",
+      "product specialist",
+      "digital banking",
+      "marketing officer",
+      "digital payments",
+      "API integration",
+      "CyberSource",
+      "open banking",
+      "digital wallet",
+      "UAT",
+      "merchant acquisition"
+    ],
+    "baseUrl": "https://helentigistu.vercel.app",
+    "locale": "en_US"
+  },
+  "person": {
+    "fullName": "Helen Tigistu",
+    "headline": "Fintech Product Specialist",
+    "tagline": "Product enablement for digital payments, open APIs, and bank-grade customer experiences.",
+    "location": "Addis Ababa, Ethiopia",
+    "summary": "Experienced fintech professional bridging product, marketing, and operations—from API vendor onboarding and CyberSource security support to training bank teams and scaling digital wallet and P2P services. Known for translating complex payment flows into clear enablement, exceeding revenue and satisfaction expectations, and partnering across product, engineering, sales, and risk.",
+    "profileBullets": [
+      "Experienced in fintech as Product Specialist, Marketing Officer, and Customer Service Representative",
+      "Expertise in digital marketing, contact center operations, and high-accuracy data encoding",
+      "Strong relationship management across banks, merchants, vendors, and internal stakeholders",
+      "Consistent record of exceeding sales targets and supporting revenue growth",
+      "Drives customer satisfaction, actionable analytics, and measurable business outcomes"
+    ]
+  },
+  "contact": {
+    "email": "hello@helentigistu.com",
+    "phone": "+251 900 000 000",
+    "whatsappE164": "251900000000",
+    "whatsappDisplay": "WhatsApp (Ethiopia)"
+  },
+  "navigation": [
+    { "label": "Home", "href": "/" },
+    { "label": "About", "href": "/about" },
+    { "label": "Experience", "href": "/experience" },
+    { "label": "Projects", "href": "/projects" },
+    { "label": "Resume", "href": "/resume" },
+    { "label": "Contact", "href": "/contact" }
+  ],
+  "highlights": [
+    {
+      "label": "API vendors onboarded",
+      "value": "20+",
+      "detail": "Integrated partners into an open API platform with documentation and cohort alignment."
+    },
+    {
+      "label": "Bank partnerships supported",
+      "value": "Dashen & Oromia",
+      "detail": "Training, enablement, and product education for flagship Ethiopian institutions."
+    },
+    {
+      "label": "Data throughput",
+      "value": "300+",
+      "detail": "Weekly encoded data points with accuracy and on-time processing at ZX Company."
+    }
+  ],
+  "skills": {
+    "categories": [
+      {
+        "title": "Product & delivery",
+        "items": [
+          "Product documentation & requirement specs",
+          "User guides & feature breakdowns",
+          "QA & UAT support with feedback loops",
+          "Reporting on performance, feedback, and market trends"
+        ]
+      },
+      {
+        "title": "Payments & platforms",
+        "items": [
+          "Digital wallets & mobile wallet applications",
+          "Online bill payments & airtime top-ups",
+          "P2P eWallet services",
+          "API integration & vendor onboarding",
+          "CyberSource security support"
+        ]
+      },
+      {
+        "title": "Growth & customers",
+        "items": [
+          "Marketing strategy & campaign execution",
+          "Digital marketing (web, email, social)",
+          "Merchant relationships & partnerships",
+          "Contact center operations & escalation",
+          "Customer service excellence & retention"
+        ]
+      },
+      {
+        "title": "Core professional skills",
+        "items": [
+          "Communication",
+          "Project management",
+          "Basic IT skills",
+          "Problem solving"
+        ]
+      }
+    ]
+  },
+  "languages": [
+    { "name": "English", "level": "Professional" },
+    { "name": "Amharic", "level": "Native" }
+  ],
+  "education": [
+    {
+      "degree": "BA in Accounting & Finance",
+      "institution": "St. Mary's University",
+      "period": "",
+      "notes": "Foundational rigor in financial analysis, reporting discipline, and stakeholder-ready communication—applied daily across banking and fintech initiatives."
+    }
+  ],
+  "experience": [
+    {
+      "id": "finserv-product-specialist",
+      "company": "FinServ Technology Service PLC",
+      "location": "Ethiopia",
+      "role": "Product Specialist",
+      "period": "Apr 2023 – Present",
+      "summary": "Leads product enablement for banks and sales teams across digital payments, open APIs, and CyberSource-aligned security workflows.",
+      "achievements": [
+        "Delivered training programs for banks and sales teams covering product knowledge, live demos, and granular feature breakdowns.",
+        "Onboarded 20+ API vendors into an open API platform, aligning technical documentation, integration paths, and go-live readiness.",
+        "Provided CyberSource security support, helping partners maintain trusted digital commerce experiences.",
+        "Supported Dashen Bank and Oromia Bank with training, sales enablement, and recurring product education sessions.",
+        "Delivered and championed digital payment capabilities spanning digital wallet, online bill payments, airtime top-ups, P2P eWallet services, and mobile wallet applications.",
+        "Partnered on QA and UAT cycles—capturing feedback, triaging issues, and iterating features with product and engineering stakeholders.",
+        "Maintained product documentation, requirement specifications, and user guides for consistent, audit-ready knowledge transfer.",
+        "Produced reports on product performance, customer feedback, and market trends to inform roadmap and revenue priorities."
+      ],
+      "tags": [
+        "API onboarding",
+        "CyberSource",
+        "Digital wallet",
+        "Bank enablement",
+        "QA / UAT"
+      ]
+    },
+    {
+      "id": "amole-marketing",
+      "company": "Amole Digital Banking (Dashen Bank)",
+      "location": "Ethiopia",
+      "role": "Marketing Officer",
+      "period": "Aug 2021 – Jun 2023",
+      "summary": "Built go-to-market motion for a flagship digital banking brand, orchestrating merchant acquisition, multi-channel campaigns, and cross-functional alignment.",
+      "achievements": [
+        "Developed marketing strategies tailored to digital banking adoption and merchant growth objectives.",
+        "Managed merchant relationships and strategic partnerships to expand distribution and product usage.",
+        "Organized campaigns, events, and onboarding activations that accelerated customer acquisition.",
+        "Collaborated across Product, Sales, and Development to launch cohesive customer journeys.",
+        "Gathered customer insights to refine user experiences and strengthen retention metrics."
+      ],
+      "tags": [
+        "Dashen Bank",
+        "Merchant acquisition",
+        "Campaigns",
+        "Cross-functional leadership"
+      ]
+    },
+    {
+      "id": "amole-csr",
+      "company": "Amole Digital Banking (Dashen Bank)",
+      "location": "Ethiopia",
+      "role": "Customer Service Representative",
+      "period": "Aug 2021 – Jun 2023",
+      "summary": "Delivered frontline excellence while supporting Amole's digital banking operations with accurate information and proactive retention.",
+      "achievements": [
+        "Executed data entry and administrative operations with high attention to detail.",
+        "Handled and routed inbound service interactions, ensuring timely resolutions.",
+        "Delivered precise product and service guidance that reduced repeat contacts.",
+        "Resolved complex issues while reinforcing loyalty and long-term customer retention."
+      ],
+      "tags": [
+        "Customer experience",
+        "Operations",
+        "Retention"
+      ]
+    },
+    {
+      "id": "africa118-contact",
+      "company": "Africa118 International",
+      "location": "Ethiopia",
+      "role": "Contact Center Representative",
+      "period": "Jan 2021 – Jul 2021",
+      "summary": "Owned voice-channel interactions with disciplined escalation paths and clear, professional communication.",
+      "achievements": [
+        "Managed inbound and outbound contact programs with consistent service quality.",
+        "Diagnosed issues, escalated when required, and closed cases with documented outcomes.",
+        "Maintained professional, concise communication aligned with brand standards."
+      ],
+      "tags": ["Contact center", "Escalation management"]
+    },
+    {
+      "id": "africa118-marketing",
+      "company": "Africa118 International",
+      "location": "Ethiopia",
+      "role": "Digital Marketer",
+      "period": "Jan 2021 – Jul 2021",
+      "summary": "Scaled digital discovery through integrated campaigns that lifted traffic, engagement, and qualified leads.",
+      "achievements": [
+        "Built digital campaign strategies spanning funnel design, messaging, and channel mix.",
+        "Managed content for websites, email programs, and social media properties.",
+        "Drove measurable traffic and engagement gains through continuous experimentation."
+      ],
+      "tags": ["Digital marketing", "Content", "Growth"]
+    },
+    {
+      "id": "zx-encoder",
+      "company": "ZX Company",
+      "location": "",
+      "role": "Data Encoder",
+      "period": "Prior experience",
+      "summary": "High-volume, high-accuracy data processing supporting downstream analytics and operations teams.",
+      "achievements": [
+        "Encoded 300+ data points weekly with rigorous quality control.",
+        "Ensured accuracy, validation, and timely processing under tight deadlines."
+      ],
+      "tags": ["Data encoding", "Quality assurance"]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "api-vendor-onboarding",
+      "title": "API Vendor Onboarding System",
+      "company": "FinServ Technology Service PLC",
+      "period": "2023 – Present",
+      "impact": "Scaled an open API ecosystem by onboarding 20+ vendors with documentation, integration checkpoints, and executive-ready reporting.",
+      "description": "Structured end-to-end onboarding for API partners—pairing integration playbooks, security reviews, and stakeholder training so each vendor launched with confidence.",
+      "outcomes": [
+        "Standardized onboarding assets that reduced repetitive back-and-forth for engineering and sales teams.",
+        "Aligned leadership on integration health through milestone tracking and vendor cohort insights."
+      ],
+      "technologies": [
+        "Open API platform governance",
+        "Partner onboarding",
+        "Product documentation"
+      ]
+    },
+    {
+      "slug": "digital-wallet-p2p",
+      "title": "Digital Wallet & P2P Services Launch",
+      "company": "FinServ Technology Service PLC",
+      "period": "2023 – Present",
+      "impact": "Delivered training and field enablement for digital wallet, bill pay, airtime, and P2P experiences serving banks and merchants.",
+      "description": "Translated wallet, bill payment, airtime, and peer-to-peer flows into demo scripts, sales tools, and banker-ready education.",
+      "outcomes": [
+        "Accelerated adoption through scenario-based workshops and reusable demo collateral.",
+        "Captured iterative feedback during QA/UAT to refine UX before wide release."
+      ],
+      "technologies": [
+        "Digital wallet",
+        "Bill payments",
+        "P2P transfers",
+        "Mobile applications"
+      ]
+    },
+    {
+      "slug": "bank-staff-training",
+      "title": "Bank Staff Training Program",
+      "company": "FinServ Technology Service PLC",
+      "period": "2023 – Present",
+      "impact": "Upskilled teams at Dashen Bank and Oromia Bank through recurring training on product positioning, workflows, and security posture.",
+      "description": "Designed and delivered modular curricula blending product deep-dives, CyberSource-aligned security context, and hands-on feature walkthroughs.",
+      "outcomes": [
+        "Improved banker confidence when pitching digital payment solutions.",
+        "Reduced time-to-competence for new product releases across branch and digital channels."
+      ],
+      "technologies": [
+        "Enablement design",
+        "CyberSource support",
+        "Executive storytelling"
+      ]
+    },
+    {
+      "slug": "qa-uat-feedback-loop",
+      "title": "QA & UAT Feedback Loop",
+      "company": "FinServ Technology Service PLC",
+      "period": "2023 – Present",
+      "impact": "Institutionalized a feedback rhythm between pilot users, product owners, and engineers to ship higher-quality releases.",
+      "description": "Facilitated structured UAT sessions, synthesized findings, and prioritized enhancements for digital payment experiences.",
+      "outcomes": [
+        "Surfaced usability issues before production rollout.",
+        "Documented insights that fed roadmap decisions and customer-facing release notes."
+      ],
+      "technologies": ["UAT facilitation", "Product documentation", "Stakeholder workshops"]
+    },
+    {
+      "slug": "marketing-campaign-execution",
+      "title": "Marketing Campaign Execution",
+      "company": "Amole Digital Banking (Dashen Bank)",
+      "period": "2021 – 2023",
+      "impact": "Launched multi-touch campaigns and experiential activations that lifted awareness for Amole's digital banking suite.",
+      "description": "Owned campaign calendars, creative coordination, and post-event analytics while partnering across sales and product.",
+      "outcomes": [
+        "Expanded merchant participation through structured onboarding events.",
+        "Aligned messaging with measurable funnel metrics and customer insights."
+      ],
+      "technologies": [
+        "Integrated marketing",
+        "Event activation",
+        "Merchant marketing"
+      ]
+    },
+    {
+      "slug": "merchant-acquisition",
+      "title": "Merchant Acquisition & Partnerships",
+      "company": "Amole Digital Banking (Dashen Bank)",
+      "period": "2021 – 2023",
+      "impact": "Strengthened the merchant network by nurturing strategic relationships and repeatable partnership playbooks.",
+      "description": "Balanced relationship management with pipeline discipline—ensuring partners understood value, incentives, and operational readiness.",
+      "outcomes": [
+        "Improved partner retention through proactive education and issue resolution.",
+        "Fed product teams with frontline feedback to sharpen digital banking features."
+      ],
+      "technologies": [
+        "Partnership management",
+        "Sales enablement",
+        "CX insights"
+      ]
+    },
+    {
+      "slug": "customer-service-optimization",
+      "title": "Customer Service Optimization Initiative",
+      "company": "Amole Digital Banking (Dashen Bank)",
+      "period": "2021 – 2023",
+      "impact": "Raised first-contact resolution by pairing accurate product knowledge with disciplined routing and documentation.",
+      "description": "Operationalized repeatable service patterns for digital banking inquiries while supporting administrative accuracy.",
+      "outcomes": [
+        "Reduced customer churn risk through proactive education and empathetic resolution.",
+        "Maintained reliable data entry practices that supported downstream reporting."
+      ],
+      "technologies": ["Service design", "Knowledge management", "CRM hygiene"]
+    },
+    {
+      "slug": "contact-center-excellence",
+      "title": "Contact Center Operations Excellence",
+      "company": "Africa118 International",
+      "period": "2021",
+      "impact": "Delivered dependable voice-channel coverage with professional tone and structured escalation.",
+      "description": "Managed inbound and outbound workloads while safeguarding service-level agreements.",
+      "outcomes": [
+        "Documented cases for quality assurance and coaching cycles.",
+        "Maintained calm, precise communication during high-complexity interactions."
+      ],
+      "technologies": ["Call routing", "Issue diagnostics", "Quality monitoring"]
+    },
+    {
+      "slug": "digital-marketing-engine",
+      "title": "Digital Marketing & Content Engine",
+      "company": "Africa118 International",
+      "period": "2021",
+      "impact": "Grew qualified digital traffic by orchestrating web, email, and social content with consistent storytelling.",
+      "description": "Built editorial calendars, channel mix experiments, and reporting loops to optimize engagement.",
+      "outcomes": [
+        "Increased brand visibility through coordinated publishing cadences.",
+        "Tracked engagement signals to refine creative and targeting."
+      ],
+      "technologies": ["SEO content", "Email marketing", "Social media"]
+    },
+    {
+      "slug": "data-encoding-pipeline",
+      "title": "High-Volume Data Encoding Pipeline",
+      "company": "ZX Company",
+      "period": "Prior experience",
+      "impact": "Processed 300+ weekly data points with accuracy guardrails that protected downstream analytics integrity.",
+      "description": "Owned end-to-end encoding tasks with verification steps and deadline management.",
+      "outcomes": [
+        "Minimized rework through validation checkpoints.",
+        "Supported operations teams with dependable data freshness."
+      ],
+      "technologies": ["Data entry", "Quality control", "Throughput management"]
+    }
+  ],
+  "resume": {
+    "filePath": "/documents/helen-tigistu-resume.pdf",
+    "fileName": "Helen_Tigistu_Resume.pdf",
+    "note": "Place your PDF at public/documents/helen-tigistu-resume.pdf. The viewer and download button use this path."
+  }
+}
